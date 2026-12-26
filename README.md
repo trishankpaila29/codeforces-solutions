@@ -6,7 +6,7 @@
 
 | Total Problems | Topics |
 |---|---|
-| 3 | 7 |
+| 4 | 8 |
 
 ---
 
@@ -14,10 +14,11 @@
 
 - [bitmasks](#bitmasks) (1)
 - [brute force](#brute-force) (2)
+- [constructive algorithms](#constructive-algorithms) (1)
 - [dp](#dp) (1)
-- [greedy](#greedy) (2)
-- [implementation](#implementation) (2)
-- [math](#math) (1)
+- [greedy](#greedy) (3)
+- [implementation](#implementation) (3)
+- [math](#math) (2)
 - [sortings](#sortings) (1)
 
 ---
@@ -35,6 +36,12 @@
 | 1475B | [New Year's Number](https://codeforces.com/contest/1475/problem/B) | 900 | [C++17 (GCC 7-32)](https://github.com/trishankpaila29/codeforces-solutions/blob/HEAD/1475/B%20-%20New%20Year's%20Number/solution.cpp) |
 | 2305B | [Stable Wall](https://codeforces.com/contest/2305/problem/B) | Unrated | [C++17 (GCC 7-32)](https://github.com/trishankpaila29/codeforces-solutions/blob/HEAD/2305/B%20-%20Stable%20Wall/solution.cpp) |
 
+### constructive algorithms
+
+| # | Problem | Difficulty | Solution |
+|---|---------|------------|----------|
+| 2305C | [Who Clapped?](https://codeforces.com/contest/2305/problem/C) | Unrated | [C++17 (GCC 7-32)](https://github.com/trishankpaila29/codeforces-solutions/blob/HEAD/2305/C%20-%20Who%20Clapped%3F/solution.cpp) |
+
 ### dp
 
 | # | Problem | Difficulty | Solution |
@@ -47,6 +54,7 @@
 |---|---------|------------|----------|
 | 2304A | [Tired Knights](https://codeforces.com/contest/2304/problem/A) | Unrated | [C++17 (GCC 7-32)](https://github.com/trishankpaila29/codeforces-solutions/blob/HEAD/2304/A%20-%20Tired%20Knights/solution.cpp) |
 | 2305B | [Stable Wall](https://codeforces.com/contest/2305/problem/B) | Unrated | [C++17 (GCC 7-32)](https://github.com/trishankpaila29/codeforces-solutions/blob/HEAD/2305/B%20-%20Stable%20Wall/solution.cpp) |
+| 2305C | [Who Clapped?](https://codeforces.com/contest/2305/problem/C) | Unrated | [C++17 (GCC 7-32)](https://github.com/trishankpaila29/codeforces-solutions/blob/HEAD/2305/C%20-%20Who%20Clapped%3F/solution.cpp) |
 
 ### implementation
 
@@ -54,12 +62,14 @@
 |---|---------|------------|----------|
 | 2304A | [Tired Knights](https://codeforces.com/contest/2304/problem/A) | Unrated | [C++17 (GCC 7-32)](https://github.com/trishankpaila29/codeforces-solutions/blob/HEAD/2304/A%20-%20Tired%20Knights/solution.cpp) |
 | 2305B | [Stable Wall](https://codeforces.com/contest/2305/problem/B) | Unrated | [C++17 (GCC 7-32)](https://github.com/trishankpaila29/codeforces-solutions/blob/HEAD/2305/B%20-%20Stable%20Wall/solution.cpp) |
+| 2305C | [Who Clapped?](https://codeforces.com/contest/2305/problem/C) | Unrated | [C++17 (GCC 7-32)](https://github.com/trishankpaila29/codeforces-solutions/blob/HEAD/2305/C%20-%20Who%20Clapped%3F/solution.cpp) |
 
 ### math
 
 | # | Problem | Difficulty | Solution |
 |---|---------|------------|----------|
 | 1475B | [New Year's Number](https://codeforces.com/contest/1475/problem/B) | 900 | [C++17 (GCC 7-32)](https://github.com/trishankpaila29/codeforces-solutions/blob/HEAD/1475/B%20-%20New%20Year's%20Number/solution.cpp) |
+| 2305C | [Who Clapped?](https://codeforces.com/contest/2305/problem/C) | Unrated | [C++17 (GCC 7-32)](https://github.com/trishankpaila29/codeforces-solutions/blob/HEAD/2305/C%20-%20Who%20Clapped%3F/solution.cpp) |
 
 ### sortings
 
