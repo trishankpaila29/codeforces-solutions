@@ -6,7 +6,7 @@
 
 | Total Problems | Topics |
 |---|---|
-| 4 | 8 |
+| 5 | 9 |
 
 ---
 
@@ -16,10 +16,11 @@
 - [brute force](#brute-force) (2)
 - [constructive algorithms](#constructive-algorithms) (1)
 - [dp](#dp) (1)
-- [greedy](#greedy) (3)
+- [greedy](#greedy) (4)
 - [implementation](#implementation) (3)
 - [math](#math) (2)
 - [sortings](#sortings) (1)
+- [strings](#strings) (1)
 
 ---
 
@@ -52,6 +53,7 @@
 
 | # | Problem | Difficulty | Solution |
 |---|---------|------------|----------|
+| 1374C | [Move Brackets](https://codeforces.com/contest/1374/problem/C) | 1000 | [C++17 (GCC 7-32)](https://github.com/trishankpaila29/codeforces-solutions/blob/HEAD/1374/C%20-%20Move%20Brackets/solution.cpp) |
 | 2304A | [Tired Knights](https://codeforces.com/contest/2304/problem/A) | Unrated | [C++17 (GCC 7-32)](https://github.com/trishankpaila29/codeforces-solutions/blob/HEAD/2304/A%20-%20Tired%20Knights/solution.cpp) |
 | 2305B | [Stable Wall](https://codeforces.com/contest/2305/problem/B) | Unrated | [C++17 (GCC 7-32)](https://github.com/trishankpaila29/codeforces-solutions/blob/HEAD/2305/B%20-%20Stable%20Wall/solution.cpp) |
 | 2305C | [Who Clapped?](https://codeforces.com/contest/2305/problem/C) | Unrated | [C++17 (GCC 7-32)](https://github.com/trishankpaila29/codeforces-solutions/blob/HEAD/2305/C%20-%20Who%20Clapped%3F/solution.cpp) |
@@ -76,6 +78,12 @@
 | # | Problem | Difficulty | Solution |
 |---|---------|------------|----------|
 | 2305B | [Stable Wall](https://codeforces.com/contest/2305/problem/B) | Unrated | [C++17 (GCC 7-32)](https://github.com/trishankpaila29/codeforces-solutions/blob/HEAD/2305/B%20-%20Stable%20Wall/solution.cpp) |
+
+### strings
+
+| # | Problem | Difficulty | Solution |
+|---|---------|------------|----------|
+| 1374C | [Move Brackets](https://codeforces.com/contest/1374/problem/C) | 1000 | [C++17 (GCC 7-32)](https://github.com/trishankpaila29/codeforces-solutions/blob/HEAD/1374/C%20-%20Move%20Brackets/solution.cpp) |
 
 ---
 
