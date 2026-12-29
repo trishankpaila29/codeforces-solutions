@@ -6,23 +6,32 @@
 
 | Total Problems | Topics |
 |---|---|
-| 9 | 9 |
+| 11 | 12 |
 
 ---
 
 ## 📂 Topic-Wise Problems
 
+- [binary search](#binary-search) (1)
 - [bitmasks](#bitmasks) (1)
 - [brute force](#brute-force) (4)
-- [constructive algorithms](#constructive-algorithms) (2)
+- [constructive algorithms](#constructive-algorithms) (3)
+- [data structures](#data-structures) (1)
 - [dp](#dp) (2)
-- [greedy](#greedy) (5)
-- [implementation](#implementation) (4)
+- [greedy](#greedy) (7)
+- [implementation](#implementation) (5)
 - [math](#math) (4)
 - [sortings](#sortings) (2)
 - [strings](#strings) (1)
+- [two pointers](#two-pointers) (2)
 
 ---
+
+### binary search
+
+| # | Problem | Difficulty | Solution |
+|---|---------|------------|----------|
+| 1669F | [Eating Candies](https://codeforces.com/contest/1669/problem/F) | 1100 | [C++17 (GCC 7-32)](https://github.com/trishankpaila29/codeforces-solutions/blob/HEAD/1669/F%20-%20Eating%20Candies/solution.cpp) |
 
 ### bitmasks
 
@@ -43,8 +52,15 @@
 
 | # | Problem | Difficulty | Solution |
 |---|---------|------------|----------|
+| 1691B | [Shoe Shuffling](https://codeforces.com/contest/1691/problem/B) | 1000 | [C++17 (GCC 7-32)](https://github.com/trishankpaila29/codeforces-solutions/blob/HEAD/1691/B%20-%20Shoe%20Shuffling/solution.cpp) |
 | 1999B | [Card Game](https://codeforces.com/contest/1999/problem/B) | 1000 | [C++17 (GCC 7-32)](https://github.com/trishankpaila29/codeforces-solutions/blob/HEAD/1999/B%20-%20Card%20Game/solution.cpp) |
 | 2305C | [Who Clapped?](https://codeforces.com/contest/2305/problem/C) | Unrated | [C++17 (GCC 7-32)](https://github.com/trishankpaila29/codeforces-solutions/blob/HEAD/2305/C%20-%20Who%20Clapped%3F/solution.cpp) |
+
+### data structures
+
+| # | Problem | Difficulty | Solution |
+|---|---------|------------|----------|
+| 1669F | [Eating Candies](https://codeforces.com/contest/1669/problem/F) | 1100 | [C++17 (GCC 7-32)](https://github.com/trishankpaila29/codeforces-solutions/blob/HEAD/1669/F%20-%20Eating%20Candies/solution.cpp) |
 
 ### dp
 
@@ -58,6 +74,8 @@
 | # | Problem | Difficulty | Solution |
 |---|---------|------------|----------|
 | 1374C | [Move Brackets](https://codeforces.com/contest/1374/problem/C) | 1000 | [C++17 (GCC 7-32)](https://github.com/trishankpaila29/codeforces-solutions/blob/HEAD/1374/C%20-%20Move%20Brackets/solution.cpp) |
+| 1669F | [Eating Candies](https://codeforces.com/contest/1669/problem/F) | 1100 | [C++17 (GCC 7-32)](https://github.com/trishankpaila29/codeforces-solutions/blob/HEAD/1669/F%20-%20Eating%20Candies/solution.cpp) |
+| 1691B | [Shoe Shuffling](https://codeforces.com/contest/1691/problem/B) | 1000 | [C++17 (GCC 7-32)](https://github.com/trishankpaila29/codeforces-solutions/blob/HEAD/1691/B%20-%20Shoe%20Shuffling/solution.cpp) |
 | 1849B | [Monsters](https://codeforces.com/contest/1849/problem/B) | 1000 | [C++17 (GCC 7-32)](https://github.com/trishankpaila29/codeforces-solutions/blob/HEAD/1849/B%20-%20Monsters/solution.cpp) |
 | 2304A | [Tired Knights](https://codeforces.com/contest/2304/problem/A) | Unrated | [C++17 (GCC 7-32)](https://github.com/trishankpaila29/codeforces-solutions/blob/HEAD/2304/A%20-%20Tired%20Knights/solution.cpp) |
 | 2305B | [Stable Wall](https://codeforces.com/contest/2305/problem/B) | Unrated | [C++17 (GCC 7-32)](https://github.com/trishankpaila29/codeforces-solutions/blob/HEAD/2305/B%20-%20Stable%20Wall/solution.cpp) |
@@ -67,6 +85,7 @@
 
 | # | Problem | Difficulty | Solution |
 |---|---------|------------|----------|
+| 1691B | [Shoe Shuffling](https://codeforces.com/contest/1691/problem/B) | 1000 | [C++17 (GCC 7-32)](https://github.com/trishankpaila29/codeforces-solutions/blob/HEAD/1691/B%20-%20Shoe%20Shuffling/solution.cpp) |
 | 1999B | [Card Game](https://codeforces.com/contest/1999/problem/B) | 1000 | [C++17 (GCC 7-32)](https://github.com/trishankpaila29/codeforces-solutions/blob/HEAD/1999/B%20-%20Card%20Game/solution.cpp) |
 | 2304A | [Tired Knights](https://codeforces.com/contest/2304/problem/A) | Unrated | [C++17 (GCC 7-32)](https://github.com/trishankpaila29/codeforces-solutions/blob/HEAD/2304/A%20-%20Tired%20Knights/solution.cpp) |
 | 2305B | [Stable Wall](https://codeforces.com/contest/2305/problem/B) | Unrated | [C++17 (GCC 7-32)](https://github.com/trishankpaila29/codeforces-solutions/blob/HEAD/2305/B%20-%20Stable%20Wall/solution.cpp) |
@@ -93,6 +112,13 @@
 | # | Problem | Difficulty | Solution |
 |---|---------|------------|----------|
 | 1374C | [Move Brackets](https://codeforces.com/contest/1374/problem/C) | 1000 | [C++17 (GCC 7-32)](https://github.com/trishankpaila29/codeforces-solutions/blob/HEAD/1374/C%20-%20Move%20Brackets/solution.cpp) |
+
+### two pointers
+
+| # | Problem | Difficulty | Solution |
+|---|---------|------------|----------|
+| 1669F | [Eating Candies](https://codeforces.com/contest/1669/problem/F) | 1100 | [C++17 (GCC 7-32)](https://github.com/trishankpaila29/codeforces-solutions/blob/HEAD/1669/F%20-%20Eating%20Candies/solution.cpp) |
+| 1691B | [Shoe Shuffling](https://codeforces.com/contest/1691/problem/B) | 1000 | [C++17 (GCC 7-32)](https://github.com/trishankpaila29/codeforces-solutions/blob/HEAD/1691/B%20-%20Shoe%20Shuffling/solution.cpp) |
 
 ---
 
