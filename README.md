@@ -6,12 +6,13 @@
 
 | Total Problems | Topics |
 |---|---|
-| 12 | 12 |
+| 14 | 13 |
 
 ---
 
 ## 📂 Topic-Wise Problems
 
+- [Uncategorized](#uncategorized) (2)
 - [binary search](#binary-search) (1)
 - [bitmasks](#bitmasks) (1)
 - [brute force](#brute-force) (4)
@@ -26,6 +27,13 @@
 - [two pointers](#two-pointers) (2)
 
 ---
+
+### Uncategorized
+
+| # | Problem | Difficulty | Solution |
+|---|---------|------------|----------|
+| 2301A | [Deletion Game](https://codeforces.com/contest/2301/problem/A) | Unrated | [C++17 (GCC 7-32)](https://github.com/trishankpaila29/codeforces-solutions/blob/HEAD/2301/A%20-%20Deletion%20Game/solution.cpp) |
+| 2301B | [Eating Contest](https://codeforces.com/contest/2301/problem/B) | Unrated | [C++17 (GCC 7-32)](https://github.com/trishankpaila29/codeforces-solutions/blob/HEAD/2301/B%20-%20Eating%20Contest/solution.cpp) |
 
 ### binary search
 
